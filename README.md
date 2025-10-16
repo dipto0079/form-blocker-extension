@@ -22,4 +22,3 @@ If not confirmed, the form submission is blocked immediately.
 
 ---
 
-## 📁 Folder Structure
