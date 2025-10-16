@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Form Submit Protector",
+  "version": "1.0",
+  "description": "Shows all form data before submitting. Blocks submit if not confirmed.",
+  "permissions": ["scripting", "activeTab"],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"]
+    }
+  ],
+  "icons": {
+    "128": "icon.png"
+  }
+}
